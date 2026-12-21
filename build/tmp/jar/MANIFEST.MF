@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: ethery_faunaengine
+Specification-Vendor: Jack~SnaP540~
+Specification-Version: 1
+Implementation-Title: ethery_faunaengine
+Implementation-Version: 1.0-SNAPSHOT
+Implementation-Vendor: Jack~SnaP540~
+Implementation-Timestamp: 2026-12-20T23:28:52-0500
+

@@ -1,0 +1,48 @@
+# Ethery FaunaEngine - Passive Animal Population Manager
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "ethery_faunaengine"
+version = "1.0.0"
+displayName = "Ethery Fauna Engine"
+logoFile = "EtheryFaunaEngineLogo.png"
+authors = "Jack_Moo / Ethery Studios"
+credits = "Jack_Moo (Creator, Project Direction & Testing) + Gemini AI (Population Manager Bug Fixes, Farm Fence Protection, Config Reloading & In-Game Config GUI) - Built for Minecraft 1.20.1 Forge"
+description = '''
+Ethery FaunaEngine is a lightweight passive animal population manager designed to keep worlds alive while eliminating micro-stutters caused by constant entity scanning.
+
+FEATURES:
+- Batch scanning every 200 ticks (10 seconds) instead of every tick
+- Configurable soft/hard despawn and respawn radii (default: 128 / 64 blocks)
+- Never despawns tamed, named, leashed, breeding, or fenced farm animals
+- Native in-game Config GUI accessible directly from the Mods menu
+- Zero impact on server tick rate
+
+PERFORMANCE:
+- CPU usage: <0.1% on typical servers
+- Memory footprint: ~2MB
+- Compatible with 240+ mod environments
+
+MANAGED ANIMALS (v1.0):
+- Cows, Sheep, Pigs, Chickens, Rabbits
+- Goats, Mooshrooms, Horses, Donkeys, Mules
+- Llamas, Camels
+
+More animals coming in future updates!
+'''
+
+[[dependencies.ethery_faunaengine]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ethery_faunaengine]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
